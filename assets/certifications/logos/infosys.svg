@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <circle cx="50" cy="50" r="48" fill="#FFFFFF" stroke="#007CC3" stroke-width="2"/>
+  <!-- Infosys Wordmark & Springboard Accent -->
+  <g transform="translate(10, 32)">
+    <text x="40" y="22" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#007CC3" text-anchor="middle" letter-spacing="-0.5">Infosys</text>
+    <rect x="18" y="28" width="44" height="11" rx="5.5" fill="#E85022"/>
+    <text x="40" y="36.5" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="6.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">Springboard</text>
+  </g>
+</svg>

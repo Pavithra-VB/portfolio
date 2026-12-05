@@ -1,0 +1,207 @@
+[
+  {
+    "id": "ibm-machine-learning",
+    "title": "Introduction to Machine Learning",
+    "issuer": "IBM SkillsBuild",
+    "issuerCode": "IBM",
+    "issuerLogo": "assets/certifications/logos/ibm.svg",
+    "image": "assets/certifications/ibm_ml.png",
+    "issueDate": "November 2026",
+    "credentialId": "ALM-COURSE_4058865",
+    "category": "AI & Machine Learning",
+    "skills": [
+      "Foundational principles of supervised, unsupervised, and reinforcement learning",
+      "Key algorithms including linear regression, decision trees, and k-means clustering",
+      "Model evaluation metrics, train-test splitting, and bias-variance tradeoff",
+      "Practical workflows for deploying end-to-end ML pipelines in Python"
+    ]
+  },
+  {
+    "id": "kaggle-computer-vision",
+    "title": "Computer Vision",
+    "issuer": "Kaggle",
+    "issuerCode": "Kaggle",
+    "issuerLogo": "assets/certifications/logos/kaggle.svg",
+    "image": "assets/certifications/kaggle_opencv.png",
+    "issueDate": "November 2026",
+    "credentialId": "Kaggle Verified",
+    "category": "Computer Vision",
+    "skills": [
+      "Convolutional neural networks (CNNs) for automated visual feature extraction",
+      "Designing custom kernels and convolutional filters for edge detection",
+      "Sliding windows, maximum pooling, and feature-map invariant representations",
+      "Transfer learning leveraging modern pre-trained deep vision backbones"
+    ]
+  },
+  {
+    "id": "opencv-bootcamp",
+    "title": "OpenCV Bootcamp",
+    "issuer": "OpenCV University",
+    "issuerCode": "OpenCV",
+    "issuerLogo": "assets/certifications/logos/opencv.svg",
+    "image": "assets/certifications/opencv_bootcamp.png",
+    "issueDate": "November 2026",
+    "credentialId": "33996c2e0ed340769214e6dca29a60e8",
+    "category": "Computer Vision",
+    "skills": [
+      "Real-time video processing, thresholding, and morphological filtering",
+      "Color space manipulation across RGB, HSV, and Grayscale representations",
+      "Contour extraction, spatial bounding boxes, and multi-object tracking",
+      "High-throughput computer vision utilizing OpenCV Python and C++ backends"
+    ]
+  },
+  {
+    "id": "oracle-dbms",
+    "title": "Applied Database Systems 23ai",
+    "issuer": "Oracle Academy",
+    "issuerCode": "Oracle",
+    "issuerLogo": "assets/certifications/logos/oracle.svg",
+    "image": "assets/certifications/oracle_DBMS.png",
+    "issueDate": "December 2025",
+    "credentialId": "Oracle Academy",
+    "category": "Database Engineering",
+    "skills": [
+      "Relational database architecture, entity-relationship modeling, and schema design",
+      "Advanced SQL mastery: complex joins, nested subqueries, and analytical functions",
+      "Database normalization (1NF through BCNF) to ensure data consistency",
+      "Transaction concurrency control, rollback mechanisms, and ACID compliance"
+    ]
+  },
+  {
+    "id": "redhat-python",
+    "title": "Python Programming with Red Hat",
+    "issuer": "Red Hat",
+    "issuerCode": "Red Hat",
+    "issuerLogo": "assets/certifications/logos/redhat.svg",
+    "image": "assets/certifications/redhat_python_programming.png",
+    "issueDate": "September 2025",
+    "credentialId": "AD141 - RHA Ver. 9.0",
+    "category": "Software Engineering",
+    "skills": [
+      "Enterprise Python scripting, object-oriented architecture, and custom packages",
+      "Efficient file streaming, JSON/CSV parsing, and automated data pipelines",
+      "Defensive programming with comprehensive exception handling and unit tests",
+      "Automated system administration and task orchestration in Linux environments"
+    ]
+  },
+  {
+    "id": "infosys-ai-chatgpt",
+    "title": "Artificial Intelligence",
+    "issuer": "Infosys Springboard",
+    "issuerCode": "Infosys",
+    "issuerLogo": "assets/certifications/logos/infosys.svg",
+    "image": "assets/certifications/infosys_springboard_AI.png",
+    "issueDate": "November 2025",
+    "credentialId": "Infosys Springboard",
+    "category": "AI & Machine Learning",
+    "skills": [
+      "Core AI theory, neural network foundations, and deep learning architectures",
+      "Generative AI paradigms, transformer models, and prompt engineering methods",
+      "Practical deployment considerations for NLP and intelligent computer vision",
+      "Responsible AI governance, privacy standards, and ethical deployment guidelines"
+    ]
+  },
+  {
+    "id": "infosys-cognitive-pm",
+    "title": "Cognitive Project Management in AI",
+    "issuer": "Infosys Springboard",
+    "issuerCode": "Infosys",
+    "issuerLogo": "assets/certifications/logos/infosys.svg",
+    "image": "assets/certifications/infosys_springboard_cognitive project management.png",
+    "issueDate": "December 2025",
+    "credentialId": "Infosys Springboard",
+    "category": "Management & AI",
+    "skills": [
+      "Full lifecycle management for cognitive and non-deterministic AI solutions",
+      "Data discovery, feasibility assessment, and success criteria benchmarking",
+      "Agile ML sprint structures adapted for ongoing experimentation and retraining",
+      "Cross-functional stakeholder alignment, ethical risk audits, and ROI analysis"
+    ]
+  },
+  {
+    "id": "codechef-500",
+    "title": "500-Difficulty Rating Practice Problems",
+    "issuer": "CodeChef",
+    "issuerCode": "CodeChef",
+    "issuerLogo": "assets/certifications/logos/codechef.svg",
+    "image": "assets/certifications/code_chef_50problems.png",
+    "issueDate": "April 2026",
+    "credentialId": "331ab89",
+    "category": "Algorithms & Problem Solving",
+    "skills": [
+      "Algorithmic problem-solving logic and procedural efficiency in competitive coding",
+      "Core data structures implementation: dynamic arrays, stacks, and search loops",
+      "Asymptotic time and space complexity optimization under strict test limits",
+      "Rapid debugging of edge-case scenarios and standard input/output parsing"
+    ]
+  },
+  {
+    "id": "simplilearn-ml-beginners",
+    "title": "Machine Learning for Beginners",
+    "issuer": "Simplilearn SkillUp",
+    "issuerCode": "Simplilearn",
+    "issuerLogo": "assets/certifications/logos/simplilearn.svg",
+    "image": "assets/certifications/simpli_learn_ML.png",
+    "issueDate": "November 2026",
+    "credentialId": "11032482",
+    "category": "AI & Machine Learning",
+    "skills": [
+      "Statistical foundations and exploratory data analysis (EDA) techniques",
+      "Predictive modeling using classification and regression tree ensembles",
+      "Feature engineering, scaling, and handling imbalanced datasets",
+      "Performance evaluation through confusion matrices, F1-score, and ROC curves"
+    ]
+  },
+  {
+    "id": "simplilearn-business-analysis",
+    "title": "Business Analysis Basics",
+    "issuer": "Simplilearn SkillUp",
+    "issuerCode": "Simplilearn",
+    "issuerLogo": "assets/certifications/logos/simplilearn.svg",
+    "image": "assets/certifications/simplilearn_business analysis basics.png",
+    "issueDate": "November 2026",
+    "credentialId": "10986711",
+    "category": "Professional Development",
+    "skills": [
+      "Eliciting and documenting business requirements from diverse stakeholders",
+      "User story writing, acceptance criteria formulation, and backlog prioritization",
+      "Business process modeling (BPMN), workflow mapping, and gap analysis",
+      "Collaborative requirements bridging between engineering teams and clients"
+    ]
+  },
+  {
+    "id": "simplilearn-communication",
+    "title": "Communication Skills Course",
+    "issuer": "Simplilearn SkillUp",
+    "issuerCode": "Simplilearn",
+    "issuerLogo": "assets/certifications/logos/simplilearn.svg",
+    "image": "assets/certifications/simplilearn_communication_skill.png",
+    "issueDate": "November 2026",
+    "credentialId": "10987736",
+    "category": "Professional Development",
+    "skills": [
+      "Clear, persuasive verbal and written communication in professional tech teams",
+      "Active listening frameworks to capture critical feedback and requirements",
+      "Visual storytelling and structuring impactful technical presentations",
+      "Cross-functional team synergy, empathy, and collaborative conflict resolution"
+    ]
+  },
+  {
+    "id": "simplilearn-interview-prep",
+    "title": "Getting Started with Interview Preparation",
+    "issuer": "Simplilearn SkillUp",
+    "issuerCode": "Simplilearn",
+    "issuerLogo": "assets/certifications/logos/simplilearn.svg",
+    "image": "assets/certifications/simplilearn_interview preparation.png",
+    "issueDate": "November 2026",
+    "credentialId": "10987964",
+    "category": "Professional Development",
+    "skills": [
+      "Mastering behavioral and technical interview questions using the STAR framework",
+      "Portfolio presentation and articulating project architecture clearly",
+      "Resume optimization highlighting technical impact and quantifiable achievements",
+      "Strategic interview presence, question formulation, and professional follow-up"
+    ]
+  }
+]
+

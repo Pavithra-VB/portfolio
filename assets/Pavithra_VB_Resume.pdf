@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3142 >>
+stream
+BT
+/F2 20 Tf 50 740 Td (PAVITHRA V B) Tj
+/F1 10 Tf 0 -18 Td (B.E. in Artificial Intelligence & Machine Learning  |  Student Trainee at Torii Minds) Tj
+/F1 9 Tf 0 -14 Td (Email: pavithrabasavaraju206@gmail.com  |  Phone: +91-7411145503  |  Bengaluru North, India) Tj
+ET
+0.7 0.7 0.7 RG 1 w 50 695 m 562 695 l S
+BT
+/F2 12 Tf 50 675 Td (SUMMARY) Tj
+/F1 9 Tf 0 -14 Td (Third-year B.E. student in Artificial Intelligence & Machine Learning at Nagarjuna College of Engineering) Tj
+/F1 9 Tf 0 -12 Td (and Technology, Bengaluru. Student Trainee at Torii Minds. Passionate about Python, AI concepts, and full-stack software development.) Tj
+/F2 12 Tf 0 -22 Td (EDUCATION) Tj
+/F2 9.5 Tf 0 -14 Td (Nagarjuna College of Engineering and Technology (NCET), Bengaluru) Tj
+/F1 9 Tf 0 -12 Td (Bachelor of Engineering in Artificial Intelligence & Machine Learning (2024 - 2028)  |  Current CGPA: 8.31) Tj
+/F2 9.5 Tf 0 -14 Td (Toppers Pre-University College, Hassan) Tj
+/F1 9 Tf 0 -12 Td (PCMB - Pre-University Course (2022 - 2024)  |  Scored: 95%) Tj
+/F2 12 Tf 0 -22 Td (EXPERIENCE) Tj
+/F2 9.5 Tf 0 -14 Td (Student Trainee - Torii Minds, Bengaluru) Tj
+/F1 9 Tf 0 -12 Td (September 2024 - Present  |  Undergoing practical training in software and emerging tech alongside B.E. studies.) Tj
+/F2 12 Tf 0 -22 Td (TECHNICAL SKILLS) Tj
+/F1 9 Tf 0 -14 Td (Languages: Python, C, Java, SQL, JavaScript) Tj
+/F1 9 Tf 0 -12 Td (Frontend: React, Vite, Tailwind CSS, HTML5, CSS3) Tj
+/F1 9 Tf 0 -12 Td (Backend & Databases: Node.js, Express.js, MongoDB, Compass, MySQL, REST APIs) Tj
+/F1 9 Tf 0 -12 Td (Tools & Concepts: Docker, Docker Compose, Git, GitHub, Linux, OOP, Data Structures & Algorithms) Tj
+/F2 12 Tf 0 -22 Td (FEATURED PROJECTS) Tj
+/F2 9.5 Tf 0 -14 Td (1. Zero Hunger: Food Donation & Management Platform) Tj
+/F1 9 Tf 0 -12 Td (Stack: HTML, CSS, JavaScript, Node.js, Express.js, MongoDB - Full-stack platform connecting food donors with NGOs.) Tj
+/F2 9.5 Tf 0 -14 Td (2. Student Management System) Tj
+/F1 9 Tf 0 -12 Td (Stack: React, Vite, Tailwind CSS, Node.js, Express, MongoDB, JWT - Secure portal with authentication and student tracking.) Tj
+/F2 9.5 Tf 0 -14 Td (3. Mini Attendance Tracker) Tj
+/F1 9 Tf 0 -12 Td (Stack: Python, OOP, Data Structures - Automated attendance calculation and attendance recording.) Tj
+/F2 9.5 Tf 0 -14 Td (4. Browser History Navigation Engine) Tj
+/F1 9 Tf 0 -12 Td (Stack: C, Stack Data Structures - Dual-stack forward and backward navigation simulator.) Tj
+/F2 9.5 Tf 0 -14 Td (5. DevOps Multi-Container Platform) Tj
+/F1 9 Tf 0 -12 Td (Stack: Docker Compose, Flask, MySQL - Multi-container architecture with database persistence.) Tj
+/F2 12 Tf 0 -22 Td (CERTIFICATIONS) Tj
+/F1 9 Tf 0 -14 Td (- Cisco Certified: C Essentials) Tj
+/F1 9 Tf 0 -12 Td (- Red Hat Certified: Python Programming) Tj
+/F1 9 Tf 0 -12 Td (- Oracle DBMS Certification) Tj
+/F1 9 Tf 0 -12 Td (- Infosys Springboard: Artificial Intelligence Primer & Generative AI / ChatGPT) Tj
+/F1 9 Tf 0 -12 Td (- Infosys Springboard: Cognitive Project Management in AI) Tj
+/F1 9 Tf 0 -12 Td (- CodeChef: 500-Difficulty Syllabus Completion in Algorithmic Problem Solving) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003445 00000 n 
+0000003515 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3590
+%%EOF

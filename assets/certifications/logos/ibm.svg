@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Circular container for badge -->
+  <circle cx="50" cy="50" r="48" fill="#FFFFFF" stroke="#0F62FE" stroke-width="2"/>
+  <!-- IBM 8-bar Logo Concept -->
+  <g fill="#0F62FE">
+    <!-- I -->
+    <rect x="20" y="32" width="12" height="4.5"/>
+    <rect x="20" y="39.5" width="12" height="4.5"/>
+    <rect x="20" y="47" width="12" height="4.5"/>
+    <rect x="20" y="54.5" width="12" height="4.5"/>
+    <rect x="20" y="62" width="12" height="4.5"/>
+    <!-- B -->
+    <path d="M 38 32 H 54 C 58 32, 60 34, 60 36.5 H 38 Z"/>
+    <path d="M 38 39.5 H 61 C 62 39.5, 62 41, 62 44 H 38 Z"/>
+    <path d="M 38 47 H 56 C 58 47, 58 49, 58 51.5 H 38 Z"/>
+    <path d="M 38 54.5 H 61 C 62 54.5, 62 56, 62 59 H 38 Z"/>
+    <path d="M 38 62 H 54 C 58 62, 60 64, 60 66.5 H 38 Z"/>
+    <!-- M -->
+    <path d="M 68 32 H 74 L 78 40 L 82 32 H 88 V 36.5 H 85 L 80 46 L 75 36.5 H 71 V 32 Z"/>
+    <path d="M 68 39.5 H 71 L 78 52 L 85 39.5 H 88 V 44 H 86 L 78 57 L 70 44 H 68 Z"/>
+    <path d="M 68 47 H 70 L 78 60 L 86 47 H 88 V 51.5 H 88 L 78 66.5 L 68 51.5 Z"/>
+    <rect x="68" y="54.5" width="6" height="4.5"/>
+    <rect x="82" y="54.5" width="6" height="4.5"/>
+    <rect x="68" y="62" width="6" height="4.5"/>
+    <rect x="82" y="62" width="6" height="4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications &amp; Credentials | Pavithra V B</title>
+  <meta name="description" content="Explore verified credentials of Pavithra V B in Artificial Intelligence, Computer Vision, Software Engineering, and Database Systems.">
+  <meta name="author" content="Pavithra V B">
+
+  <!-- Google Fonts: Editorial Serif + Clean Grotesque Sans + Metadata Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Certifications Page Stylesheet -->
+  <link rel="stylesheet" href="assets/css/certifications.css">
+</head>
+<body class="certifications-page">
+
+  <!-- ================= TOP NAVIGATION BAR ================= -->
+  <header class="cert-nav">
+    <div class="cert-nav-container">
+      
+      <!-- Left: Brand Monogram -->
+      <a href="index.html" class="cert-nav-brand" aria-label="Pavithra V B Home">
+        <div class="cert-brand-initials">P</div>
+        <span class="cert-brand-title">pavithra.</span>
+      </a>
+
+      <!-- Right: Direct Nav Links & Resume -->
+      <nav class="cert-nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="cert-nav-btn">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </a>
+        <a href="index.html#education" class="cert-nav-btn">
+          <i class="fa-solid fa-road"></i>
+          <span>Roadmap</span>
+        </a>
+        <a href="index.html#projects" class="cert-nav-btn">
+          <i class="fa-solid fa-desktop"></i>
+          <span>Projects</span>
+        </a>
+        <a href="assets/Pavithra_VB_Resume.pdf" download="Pavithra_VB_Resume.pdf" class="cert-nav-btn primary">
+          <i class="fa-solid fa-arrow-down-to-line"></i>
+          <span>Resume PDF</span>
+        </a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ================= HERO HEADER ================= -->
+  <main class="cert-header">
+    <div class="cert-eyebrow">
+      <i class="fa-solid fa-certificate"></i>
+      <span>Verified Credentials &amp; Honors</span>
+    </div>
+
+    <h1 class="cert-main-title">Interactive Certifications Deck</h1>
+
+    <p class="cert-lead-desc">
+      A collection of 12 industry credentials across Artificial Intelligence, Computer Vision, Software Architecture, and Professional Development.
+    </p>
+
+    <!-- Toolbar: Action Buttons & Filter Pills -->
+    <div class="cert-toolbar">
+      <button class="deck-action-btn btn-deal" id="dealDeckBtn" title="Deal cards into responsive gallery">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>Deal Deck to Grid</span>
+      </button>
+
+      <button class="deck-action-btn btn-stack" id="stackDeckBtn" style="display: none;" title="Gather cards back into the deck">
+        <i class="fa-solid fa-arrow-rotate-left"></i>
+        <span>Stack Them Back</span>
+      </button>
+
+      <button class="deck-action-btn btn-record" id="certRecordBtn" title="Auto-Play 3D Flying Logos &amp; Record">
+        <i class="fa-solid fa-circle-play"></i>
+        <span>Auto-Play &amp; Record</span>
+      </button>
+    </div>
+
+    <!-- Category Filter Pills (Active in Grid View) -->
+    <div class="cert-filter-pills" id="certFilterPills">
+      <button class="filter-pill active" data-filter="All">All Credentials (12)</button>
+      <button class="filter-pill" data-filter="AI &amp; Machine Learning">AI &amp; Machine Learning</button>
+      <button class="filter-pill" data-filter="Computer Vision">Computer Vision</button>
+      <button class="filter-pill" data-filter="Database Engineering">Databases</button>
+      <button class="filter-pill" data-filter="Software Engineering">Software Eng</button>
+      <button class="filter-pill" data-filter="Algorithms &amp; Problem Solving">Algorithms</button>
+      <button class="filter-pill" data-filter="Professional Development">Professional Skills</button>
+    </div>
+  </main>
+
+
+  <!-- ================= INTERACTIVE STAGE WRAPPER ================= -->
+  <section class="cert-stage-wrapper">
+
+    <!-- 1. INITIAL DECK STACK VIEW (Single card in center, others stacked behind) -->
+    <div class="deck-stack-stage" id="deckStackStage">
+      
+      <div class="deck-stack-anchor breathing" id="deckStackAnchor" title="Click or tap to deal the deck into the grid">
+        <!-- Offset & Rotated Dummy Background Cards (Simulates real physical deck) -->
+        <div class="deck-bg-card bg-3"></div>
+        <div class="deck-bg-card bg-2"></div>
+        <div class="deck-bg-card bg-1"></div>
+
+        <!-- Master Front Card in Deck -->
+        <article class="deck-front-card">
+          <div class="front-card-header">
+            <div class="front-card-badge">
+              <i class="fa-solid fa-award"></i>
+              <span>12 VERIFIED CREDENTIALS</span>
+            </div>
+            <h2 class="front-card-title">My Certifications</h2>
+            <p class="front-card-subtitle">IBM &bull; Oracle &bull; Red Hat &bull; Infosys &bull; OpenCV &bull; Kaggle &bull; CodeChef</p>
+          </div>
+
+          <!-- Mosaic of all certification issuer logos on front card -->
+          <div class="front-logo-cluster" id="frontLogoCluster">
+            <!-- Populated dynamically via certifications.js -->
+          </div>
+
+          <div class="front-card-footer">
+            <div class="front-card-hint">
+              <i class="fa-solid fa-wand-magic-sparkles hint-icon"></i>
+              <span>Tap deck to explore grid</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <!-- 2. EXPANDED RESPONSIVE GRID VIEW (3-4 cols desktop, 2 tablet, 1 mobile) -->
+    <div class="cert-grid-stage" id="certGridStage">
+      <!-- Populated dynamically via certifications.js with 12 detailed cards -->
+    </div>
+
+  </section>
+
+
+  <!-- ================= LIGHTBOX ZOOM MODAL ================= -->
+  <div class="cert-lightbox-modal" id="certLightboxModal" aria-hidden="true" role="dialog" aria-label="Certificate Full View">
+    <div class="lightbox-content-card">
+      <button class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Close certificate lightbox">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="lightbox-image-wrap">
+        <img src="" alt="Certificate Preview" class="lightbox-main-img" id="lightboxMainImg">
+      </div>
+
+      <div class="lightbox-details-wrap">
+        <div class="lightbox-meta-row">
+          <span class="cert-category-tag" id="lightboxCategory">Category</span>
+          <span class="cert-date-text" id="lightboxDate">Issue Date</span>
+        </div>
+
+        <h3 class="lightbox-title" id="lightboxTitle">Certificate Title</h3>
+
+        <div class="lightbox-issuer-row">
+          <img src="" alt="Issuer Logo" class="lightbox-issuer-badge" id="lightboxIssuerLogo">
+          <span class="lightbox-issuer-text" id="lightboxIssuer">Issuer Name</span>
+          <span class="cert-date-text" id="lightboxId">Credential ID</span>
+        </div>
+
+        <div class="lightbox-skills-header">
+          <i class="fa-solid fa-brain"></i> Key Knowledge &amp; Skills Acquired
+        </div>
+
+        <div class="lightbox-skills-grid" id="lightboxSkillsList">
+          <!-- Populated dynamically on click -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ================= EDITORIAL FOOTER ================= -->
+  <footer class="cert-footer">
+    <div class="cert-footer-container">
+      <div class="cert-footer-left">
+        <span class="cert-footer-copy">&copy; 2026 Pavithra V B. All Rights Reserved.</span>
+        <span class="cert-date-text">B.E. in Artificial Intelligence &amp; Machine Learning &bull; NCET Bengaluru</span>
+      </div>
+
+      <div class="cert-footer-links">
+        <a href="https://www.linkedin.com/in/pavithra-vb-39445332a" target="_blank" rel="noopener noreferrer" class="cert-footer-link">
+          <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+        </a>
+        <a href="https://github.com/Pavithra-VB" target="_blank" rel="noopener noreferrer" class="cert-footer-link">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="mailto:pavithrabasavaraju206@gmail.com" class="cert-footer-link">
+          <i class="fa-regular fa-envelope"></i> Email
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MINIMAL TOP-RIGHT LIVE INDICATOR ================= -->
+  <div class="tour-live-indicator" id="certLiveIndicator" style="display: none;" role="status" aria-live="polite">
+    <span class="live-rec-dot"></span>
+    <span class="live-tour-label" id="certLiveStatus">3D Deck Auto-Play</span>
+    <button class="live-tour-stop-btn" id="certLiveStopBtn" title="Stop (Esc)">Stop</button>
+  </div>
+
+  <!-- Certifications Engine Script -->
+  <script src="assets/js/certifications.js"></script>
+</body>
+</html>
+
